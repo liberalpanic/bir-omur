@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    background-color: #0b1020;
+    color: #e2e8f0;
+    image-rendering: pixelated;
+  }
+}
+
+.pixel-panel {
+  background-color: #131b2e;
+  border: 3px solid #334155;
+  box-shadow: 4px 4px 0px #020617;
+}
+
+.pixel-panel-accent {
+  background-color: #162038;
+  border: 3px solid #38bdf8;
+  box-shadow: 4px 4px 0px #020617;
+}
+
+.pixel-btn {
+  border: 2px solid #475569;
+  box-shadow: 3px 3px 0px #020617;
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+
+.pixel-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #020617;
+}
+
+.pixel-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #020617;
+}
+
+.pixel-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@keyframes intro-fade-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.intro-fade {
+  animation: intro-fade-in 500ms ease-out both;
+}

@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "classification": "calibrated_synthetic_reference",
+  "macroDefaults": {
+    "monthlyInflation": 0.028,
+    "policyRateAnnual": 0.42,
+    "monthlyDepositRate": 0.031,
+    "monthlyConsumerLoanRate": 0.038,
+    "creditCardMonthlyRate": 0.0425,
+    "creditCardLateRate": 0.0455
+  },
+  "cities": {
+    "istanbul": { "name": "İstanbul", "costMultiplier": 1.38, "baseRentTL": 24000, "salaryMultiplier": 1.22 },
+    "ankara": { "name": "Ankara", "costMultiplier": 1.12, "baseRentTL": 17500, "salaryMultiplier": 1.08 },
+    "izmir": { "name": "İzmir", "costMultiplier": 1.15, "baseRentTL": 18500, "salaryMultiplier": 1.06 },
+    "bursa": { "name": "Bursa", "costMultiplier": 1.02, "baseRentTL": 14500, "salaryMultiplier": 1.00 },
+    "antalya": { "name": "Antalya", "costMultiplier": 1.14, "baseRentTL": 18000, "salaryMultiplier": 1.02 },
+    "eskisehir": { "name": "Eskişehir", "costMultiplier": 0.92, "baseRentTL": 12000, "salaryMultiplier": 0.94 },
+    "zonguldak": { "name": "Zonguldak", "costMultiplier": 0.86, "baseRentTL": 10500, "salaryMultiplier": 0.90 }
+  }
+}

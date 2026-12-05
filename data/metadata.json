@@ -1,0 +1,28 @@
+{
+  "snapshotVersion": "1.0.0",
+  "dataClassification": "calibrated_synthetic_reference",
+  "disclaimer": "Bu dosya oyun dengesi ve çevrimdışı çalışma için TÜİK, TCMB EVDS ve BDDK kamu aralıklarından esinlenilerek kalibre edilmiş sentetik referans verisi içerir; resmi anlık istatistik beyanı değildir.",
+  "referencePeriod": "2025-Q4 / 2026-Q1 Kalibrasyonu",
+  "sources": [
+    {
+      "name": "TÜİK (Türkiye İstatistik Kurumu)",
+      "url": "https://data.tuik.gov.tr/",
+      "usage": "Şehir bazlı yaşam maliyeti ve enflasyon aralıkları kalibrasyonu (sentetik)"
+    },
+    {
+      "name": "TCMB EVDS 3",
+      "url": "https://evds3.tcmb.gov.tr/",
+      "usage": "Politika faizi, mevduat ve ihtiyaç kredisi faiz aralıkları kalibrasyonu (sentetik)"
+    },
+    {
+      "name": "BDDK",
+      "url": "https://www.bddk.gov.tr/Veri/Index/69",
+      "usage": "Kredi kartı ve tüketici kredisi risk parametreleri kalibrasyonu (sentetik)"
+    },
+    {
+      "name": "Findeks",
+      "url": "https://www.findeks.com/",
+      "usage": "Kamuya açık kredi notu faktör ağırlıkları referansı (%45, %32, %18, %5)"
+    }
+  ]
+}
